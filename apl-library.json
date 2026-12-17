@@ -1,0 +1,20 @@
+{
+  "name": "antimony",
+  "package": "antimony",
+  "version": "1.0.0",
+  "title": "مكتبة antimony للغة APL",
+  "description": "مكتبة antimony للغة APL. كلمات عربية للغة APL تلف حزمة antimony.",
+  "entry": "antimony_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "antimony"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "antimony"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-antimony"
+}
